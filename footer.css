@@ -1,0 +1,16 @@
+html,body{overscroll-behavior:none}
+.work-nav{position:relative;display:grid;align-items:center;height:36px;pointer-events:auto;font:400 14pt/1.2 "ABC Areal",Arial,sans-serif}
+.work-nav>*{grid-area:1/1;justify-self:start}
+footer .work-nav button,footer .work-nav a{display:inline-block;width:auto;height:auto;margin:0;border:0;padding:4px 0;background:none;color:inherit;font:inherit;text-decoration:none;cursor:none}
+.work-nav .choices{display:flex;align-items:center;gap:18px;opacity:var(--near,0);filter:blur(calc((1 - var(--near,0))*3px));pointer-events:none}
+.work-nav .work-title{white-space:nowrap;opacity:calc(1 - var(--near,0));filter:blur(calc(var(--near,0)*3px))}
+.work-nav.is-open .choices{pointer-events:auto}
+.work-nav.is-open .work-title{pointer-events:none}
+.work-nav a:hover,.work-nav .choices button:hover{text-decoration:underline}
+html.pointer-idle #reader-pointer{visibility:hidden}
+html.pointer-idle,html.pointer-idle *{cursor:none!important}
+@media(prefers-reduced-motion:reduce){.work-nav>*{filter:none!important}}
+.work-nav.intro-visible .work-title{opacity:0}
+.work-nav.intro-visible .work-title:focus-visible{opacity:1}
+
+dialog #close{font:inherit;text-decoration:none;min-width:32px;min-height:32px;padding:0}
